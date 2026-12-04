@@ -4,7 +4,9 @@ Análise de dados de consultas médicas e fatores relacionados às faltas dos pa
 
 Equipe: 
 Ávila da Conceição Araújo - Códigos, análise dos dados e postagem
+
 Radhyja do Carmo Silva Costa - Análise de dados e organização das informações obtidas por base.
+
 Vanessa Karoliny Alves Rodrigues - Análise dos dados e organização
 
 Sobre o projeto
